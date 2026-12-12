@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Razaq
+# Razaq Khan
 
 ![A rover follows a waypoint route while its lidar scans the floor.](assets/rover.svg)
 
